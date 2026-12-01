@@ -38,3 +38,4 @@ This repository serves as a continuous learning journal focused on cyber securit
 |2026-11-2 | eModelGen | IEEE '23 | ECHONET Lite | Automated Data Model Generation For ECHONETLITE From Textual Specifications | [ReadNote](./Fuzzing/Automated%20Data%20Model%20Gen%20From%20Textual%20Spec/Note_eModelGen.md) |
 |2026-11-10| Karonte | IEEE & S&P '20| IOT | Detecting Insecure Multi-binary Interactions in Embedded Firmware | [ReadNote](./Detecting%20Insecure%20Multi-binary%20Interactions%20in%20Embedded%20Firmware) |
 |2026-11-17 | WYCINWYC | NDSS '18 | Fuzzing | Why fuzzing embedded devices under-detects bugs | [ReadNote](./Fuzzing/WhatYouCorruptIsNotWhatYouCrash/Note_WYCINWYC.md) |
+|2026-12-24| AFL-ICP | arXiv '26 | Fuzzing | Specification-guided fuzzing: LLM turns ICP specs into grammar, seeds and a conformance oracle | [ReadNote](./Fuzzing/AFL-ICP/Note_AFL-ICP.md) |
